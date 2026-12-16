@@ -3,7 +3,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Zenox;Agentic+Coder;Java+%E2%80%A2+Python+%E2%80%A2+Rust+%E2%80%A2+Web;Building+with+AI%2C+shipping+for+real" alt="Typing SVG" />
 
 > *"I don't just write code — I orchestrate it. Humans set the vision, AI sets the pace."*
-> — **Zenox**
 
 <img src="https://komarev.com/ghpvc/?username=arzenoxw8&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile views" />
 <a href="#contact"><img src="https://img.shields.io/badge/Discord-omniposiden-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: omniposiden" /></a>
