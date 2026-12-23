@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" role="img" aria-label=""><style>
+@keyframes tw{50%{opacity:.2}}
+@keyframes dr{to{transform:translateX(34px)}}
+@keyframes sh{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%,100%{transform:translate(-420px,190px);opacity:0}}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(-90px,130px) rotate(110deg)}50%{transform:translate(-130px,270px) rotate(190deg)}75%{transform:translate(-240px,400px) rotate(300deg)}100%{transform:translate(-300px,560px) rotate(400deg)}}
+@keyframes gl{50%{opacity:.55}}
+@keyframes wv{to{transform:translateX(-600px)}}
+.t0,.t1,.t2,.t3{fill:#fff;opacity:.9}
+.t0{animation:tw 3s infinite}.t1{animation:tw 4.5s -2s infinite}.t2{animation:tw 6s -1s infinite}
+.d1{animation:dr 16s ease-in-out infinite alternate}.d2{animation:dr 11s ease-in-out infinite alternate-reverse}
+.s{opacity:0;animation:sh 9s linear infinite}.p{animation:fall 12s linear infinite}
+.g{animation:gl 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="0" x2="1200"><stop stop-color="#60a5fa" stop-opacity="0"/><stop offset=".3" stop-color="#6366f1"/><stop offset=".7" stop-color="#a855f7"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient></defs>
+<path stroke="url(#a)" stroke-width="2" d="M0 14H560M640 14H1200"/><g fill="#8b5cf6"><path d="M600 2Q602 12 612 14Q602 16 600 26Q598 16 588 14Q598 12 600 2Z"/><circle class="g" cx="574" cy="14" r="3"/><circle class="g" cx="626" cy="14" r="3"/></g></svg>
